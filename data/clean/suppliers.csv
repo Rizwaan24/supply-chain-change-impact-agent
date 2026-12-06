@@ -1,0 +1,13 @@
+id,name,country,status
+SUP-001,Acme Components,UK,Active
+SUP-002,Brightline Electronics,DE,Active
+SUP-003,Cobalt Metals,PL,Active
+SUP-004,Delta Polymers,NL,Active
+SUP-005,Eastgate Fasteners,UK,Active
+SUP-006,Fulcrum Bearings,IT,Active
+SUP-007,Granite Castings,CZ,Inactive
+SUP-008,Helix Semiconductors,TW,Active
+SUP-009,Ironbridge Forge,UK,Active
+SUP-010,Juno Sensors,FR,Active
+SUP-011,Kestrel Wiring,ES,Inactive
+SUP-012,Lumen Optics,DE,Active

@@ -1,0 +1,11 @@
+product_code,name,family
+PRD-001,Servo Drive SD-200,Drives
+PRD-002,Motor Controller MC-10,Drives
+PRD-003,PLC Module X5,Automation
+PRD-004,Industrial Sensor Hub,Automation
+PRD-005,Conveyor Gearbox G3,Mechanical
+PRD-006,HMI Panel 7in,Automation
+PRD-007,Power Supply PS-48,Power
+PRD-008,Robot Joint Actuator,Mechanical
+PRD-009,Safety Relay SR-2,Power
+PRD-010,Edge Gateway EG-1,Automation

@@ -1,0 +1,7 @@
+pandas>=2.2
+rapidfuzz>=3.9
+neo4j>=5.20
+openai>=1.40
+mcp>=1.9,<2
+streamlit>=1.36
+python-dotenv>=1.0

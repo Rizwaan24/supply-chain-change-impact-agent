@@ -1,0 +1,41 @@
+part_no,description,category,criticality,preferred_vendor
+CMP-0001,Temperature probe type 1,Sensor,Medium,Kestrel Wiring Ltd
+CMP-0002,Motor end cap type 2,Casting,Medium,Delta Polymers Ltd
+CMP-0003,Hex bolt kit type 3,Fastener,Low,KESTREL WIRING LIMITED
+CMP-0004,Motor end cap type 4,Casting,Low,Ironbridge Froge
+CMP-0005,Encoder type 5,Sensor,High,ACME COMPONENTS LIMITED
+CMP-0006,Encoder type 6,Sensor,Medium,delta polymers
+CMP-0007,Gear set type 7,Mechanical,High,Acme Components Ltd.
+CMP-0008,Hex bolt kit type 8,Fastener,Medium,LUMEN OPTICS LIMITED
+CMP-0009,Aluminium housing type 9,Casting,Medium,ironbridge forge
+CMP-0010,Signal harness type 10,Cable,High,HELIX SEMICONDUCTORS LIMITED
+CMP-0011,Signal harness type 11,Cable,High,Acme Components Ltd.
+CMP-0012,Signal harness type 12,Cable,Medium,Cobalt Metals Ltd
+CMP-0013,Signal harness type 13,Cable,Medium,FULCRUM BEARINGS LIMITED
+CMP-0014,Power cable type 14,Cable,Medium,FULCRUM BEARINGS LIMITED
+CMP-0015,Shaft type 15,Mechanical,Low,Brightlnie Electronics
+CMP-0016,Rivet pack type 16,Fastener,High,Juno Sensors Ltd.
+CMP-0017,Motor end cap type 17,Casting,Low,Lumen Optics Ltd.
+CMP-0018,Control PCB type 18,Electronics,Medium,brightline electronics
+CMP-0019,Hex bolt kit type 19,Fastener,High,Granite Catsings
+CMP-0020,Rivet pack type 20,Fastener,Medium,kestrel wiring
+CMP-0021,Capacitor bank type 21,Electronics,Low,Fulcrum Bearings Ltd.
+CMP-0022,MOSFET array type 22,Electronics,Medium,lumen optics
+CMP-0023,Proximity sensor type 23,Sensor,Low,DELTA POLYMERS LIMITED
+CMP-0024,Rivet pack type 24,Fastener,High,brightline electronics
+CMP-0025,Hex bolt kit type 25,Fastener,Low,brightline electronics
+CMP-0026,Rivet pack type 26,Fastener,Medium,Kestrel Wiring Ltd.
+CMP-0027,Encoder type 27,Sensor,High,Cobalt eMtals
+CMP-0028,Aluminium housing type 28,Casting,Low,Kestrel Wiring Ltd.
+CMP-0029,Signal harness type 29,Cable,Medium,KESTREL WIRING LIMITED
+CMP-0030,Power cable type 30,Cable,Medium,Cobalt Mteals
+CMP-0031,Aluminium housing type 31,Casting,Low,DELTA POLYMERS LIMITED
+CMP-0032,Aluminium housing type 32,Casting,Medium,eastgate fasteners
+CMP-0033,Hex bolt kit type 33,Fastener,High,Kestrel Wiring Ltd.
+CMP-0034,Shaft type 34,Mechanical,High,Delta Polymers Ltd
+CMP-0035,Gear set type 35,Mechanical,Low,Acem Components
+CMP-0036,Signal harness type 36,Cable,Low,Fulcrum Bearnigs
+CMP-0037,Power cable type 37,Cable,High,Brightline Electronics Ltd
+CMP-0038,Capacitor bank type 38,Electronics,High,lumen optics
+CMP-0039,Signal harness type 39,Cable,Low,Helix Semiconductors Ltd
+CMP-0040,Signal harness type 40,Cable,Medium,helix semiconductors

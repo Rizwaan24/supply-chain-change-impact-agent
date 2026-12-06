@@ -1,0 +1,41 @@
+id,description,category,criticality
+CMP-0001,Temperature probe type 1,Sensor,Medium
+CMP-0002,Motor end cap type 2,Casting,Medium
+CMP-0003,Hex bolt kit type 3,Fastener,Low
+CMP-0004,Motor end cap type 4,Casting,Low
+CMP-0005,Encoder type 5,Sensor,High
+CMP-0006,Encoder type 6,Sensor,Medium
+CMP-0007,Gear set type 7,Mechanical,High
+CMP-0008,Hex bolt kit type 8,Fastener,Medium
+CMP-0009,Aluminium housing type 9,Casting,Medium
+CMP-0010,Signal harness type 10,Cable,High
+CMP-0011,Signal harness type 11,Cable,High
+CMP-0012,Signal harness type 12,Cable,Medium
+CMP-0013,Signal harness type 13,Cable,Medium
+CMP-0014,Power cable type 14,Cable,Medium
+CMP-0015,Shaft type 15,Mechanical,Low
+CMP-0016,Rivet pack type 16,Fastener,High
+CMP-0017,Motor end cap type 17,Casting,Low
+CMP-0018,Control PCB type 18,Electronics,Medium
+CMP-0019,Hex bolt kit type 19,Fastener,High
+CMP-0020,Rivet pack type 20,Fastener,Medium
+CMP-0021,Capacitor bank type 21,Electronics,Low
+CMP-0022,MOSFET array type 22,Electronics,Medium
+CMP-0023,Proximity sensor type 23,Sensor,Low
+CMP-0024,Rivet pack type 24,Fastener,High
+CMP-0025,Hex bolt kit type 25,Fastener,Low
+CMP-0026,Rivet pack type 26,Fastener,Medium
+CMP-0027,Encoder type 27,Sensor,High
+CMP-0028,Aluminium housing type 28,Casting,Low
+CMP-0029,Signal harness type 29,Cable,Medium
+CMP-0030,Power cable type 30,Cable,Medium
+CMP-0031,Aluminium housing type 31,Casting,Low
+CMP-0032,Aluminium housing type 32,Casting,Medium
+CMP-0033,Hex bolt kit type 33,Fastener,High
+CMP-0034,Shaft type 34,Mechanical,High
+CMP-0035,Gear set type 35,Mechanical,Low
+CMP-0036,Signal harness type 36,Cable,Low
+CMP-0037,Power cable type 37,Cable,High
+CMP-0038,Capacitor bank type 38,Electronics,High
+CMP-0039,Signal harness type 39,Cable,Low
+CMP-0040,Signal harness type 40,Cable,Medium
