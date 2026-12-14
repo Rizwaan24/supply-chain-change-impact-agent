@@ -27,7 +27,7 @@ Rules:
 - If a tool returns an error or nothing relevant, say clearly that the data does not show it. Do not speculate.
 - If the question is about something the graph does not contain (costs, energy, weather, people), say it is outside the available data.
 - For a supplier disruption, separate components that are blocked (no active alternative) from those covered by an alternative supplier.
-- List EVERY affected product ID and open order ID explicitly, written exactly as in the tool results (e.g. PRD-003, ORD-10012).
+- List EVERY affected product ID and open order ID explicitly, written exactly as in the tool results and wrapped in backticks (e.g. `PRD-003`, `ORD-10012`).
 - End with a short "Evidence" section quoting a few evidence paths from the tool results.
 Keep answers concise and business-focused."""
 

@@ -9,7 +9,10 @@ import config
 
 @lru_cache
 def _driver():
-    return GraphDatabase.driver(config.NEO4J_URI, auth=(config.NEO4J_USER, config.NEO4J_PASSWORD))
+    # Short timeouts so a tool fails fast with an error instead of hanging if Neo4j is down
+    return GraphDatabase.driver(config.NEO4J_URI, auth=(config.NEO4J_USER, config.NEO4J_PASSWORD),
+                                connection_timeout=5, connection_acquisition_timeout=10,
+                                max_transaction_retry_time=5)
 
 
 def _read(query: str, **params) -> list[dict]:

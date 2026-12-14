@@ -1,0 +1,18 @@
+# Render blueprint for the MCP server (HTTP mode). The Next.js app deploys separately on Vercel.
+services:
+  - type: web
+    name: supply-chain-mcp
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python mcp_server.py --http
+    healthCheckPath: /health
+    envVars:
+      - key: NEO4J_URI
+        sync: false
+      - key: NEO4J_USER
+        sync: false
+      - key: NEO4J_PASSWORD
+        sync: false
+      - key: MCP_AUTH_TOKEN
+        generateValue: true
